@@ -4,8 +4,9 @@
   "og_image": "/site/chrome/og-default.jpg",
   "google_tag": {
     "_note": "Google tag IDs (GA4 G-..., Google Ads AW-...), from the Google Ads account. Empty = no tag and no cookie bar. With IDs: consent mode v2 (denied by default in the EEA, UK and CH), the bar, cross-domain with portal.sacsit.com, click events start_free_click / meet_crew_click / mail_click.",
-    "ids": []
+    "ids": ["G-YHS70GVDYP", "AW-18599794679"]
   },
+  "google_site_verification": "",
   "pages": {
     "/": {
       "title": "SOP · SCADA, MES, OEE and maintenance in one platform",

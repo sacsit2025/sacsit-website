@@ -62,13 +62,15 @@ const config: NextConfig = {
   // Cloudflare's Turnstile widget (D19) and Cloudflare Web Analytics (D20), both named here explicitly.
   async headers() {
     // 16 Dec 2026: Google's tag (analytics + Ads conversions, _newsite/consent.js) is allowed; it loads only once seo.json carries IDs.
+    // Google's regional sites (www.google.<country>) carry the audience beacon: listed for the countries we target.
+    const googleRegional = "https://www.google.com.sa https://www.google.ae https://www.google.com.lb https://www.google.dz https://www.google.com.eg https://www.google.com.qa https://www.google.com.kw https://www.google.com.om https://www.google.com.bh https://www.google.jo https://www.google.iq https://www.google.co.ma https://www.google.tn https://www.google.fr https://www.google.de https://www.google.es https://www.google.it https://www.google.nl https://www.google.be https://www.google.ch https://www.google.at https://www.google.co.uk https://www.google.ca https://www.google.com.au https://www.google.com.ng https://www.google.com.tr https://www.google.pt https://www.google.pl https://www.google.se";
     const csp = [
       "default-src 'self'",
       "script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com https://static.cloudflareinsights.com https://*.googletagmanager.com https://www.googleadservices.com https://www.google.com https://googleads.g.doubleclick.net",
       "style-src 'self' 'unsafe-inline'",
-      "img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://googleads.g.doubleclick.net https://www.google.com https://*.google.com",
+      "img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://googleads.g.doubleclick.net https://*.g.doubleclick.net https://www.google.com https://*.google.com " + googleRegional,
       "font-src 'self'",
-      "connect-src 'self' https://cloudflareinsights.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.google.com https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com https://*.doubleclick.net",
+      "connect-src 'self' https://cloudflareinsights.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.google.com https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com https://*.doubleclick.net https://analytics.google.com " + googleRegional,
       "frame-src https://challenges.cloudflare.com https://td.doubleclick.net https://www.googletagmanager.com",
       "form-action 'self'",
       "base-uri 'self'",
