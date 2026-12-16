@@ -1,0 +1,5 @@
+.wallhero.repwall h1{max-width:15ch}
+.wallhero.repwall>.wrap{width:100%}
+.wallhero.repwall .over{background:linear-gradient(90deg,rgba(20,32,47,.97) 0,rgba(20,32,47,.9) 40%,rgba(20,32,47,.45) 66%,rgba(20,32,47,.08) 88%,rgba(20,32,47,0) 100%)}
+.wallhero.repwall .wall img{box-shadow:0 10px 24px rgba(10,20,32,.35)}
+@media (max-width:820px){.wallhero.repwall .over{background:linear-gradient(180deg,rgba(20,32,47,.35) 0,rgba(20,32,47,.8) 45%,rgba(20,32,47,.96) 100%)}}

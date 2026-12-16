@@ -1,0 +1,116 @@
+{
+  "_note": "16 Dec 2026: the site must rank strongly and work with Google Ads. One title (search words first, then the brand) and one description (140-160 characters) per address; seo.py writes them into the built pages with the canonical address, the share cards and the structured data. noindex: kept out of search and the sitemap.",
+  "base": "https://www.sacsit.com",
+  "og_image": "/site/chrome/og-default.jpg",
+  "google_tag": {
+    "_note": "Google tag IDs (GA4 G-..., Google Ads AW-...), from the Google Ads account. Empty = no tag and no cookie bar. With IDs: consent mode v2 (denied by default in the EEA, UK and CH), the bar, cross-domain with portal.sacsit.com, click events start_free_click / meet_crew_click / mail_click.",
+    "ids": []
+  },
+  "pages": {
+    "/": {
+      "title": "SOP · SCADA, MES, OEE and maintenance in one platform",
+      "description": "The SCADA Open Platform: SCADA, orders and batches, OEE and energy, maintenance and reports on one database. Start free in your own cloud, then your own server.",
+      "software": true
+    },
+    "/capabilities": {
+      "noindex": true
+    },
+    "/scada": {
+      "title": "Web SCADA and HMI software, cloud or on site · SOP",
+      "description": "Browser-based SCADA: synoptics, alarms, trends and a historian, drawn once and served live on the wall, the desk and the phone. Reads your PLCs. Start free.",
+      "crumb": "SCADA"
+    },
+    "/ems": {
+      "title": "MES software: orders, recipes and batches · SOP",
+      "description": "An Execution Manufacturing System on the SCADA's own database: the plant model, signed recipes, orders on the calendar, batches and the record. Start free.",
+      "crumb": "Execution Manufacturing System"
+    },
+    "/eps": {
+      "title": "OEE, downtime and energy tracking software · SOP",
+      "description": "Equipment performance from the line's own signals: two honest OEEs on any window, every lost hour with its machine and reason, first-pass quality and energy.",
+      "crumb": "Equipment Performance System"
+    },
+    "/maintenance": {
+      "title": "CMMS: maintenance software with no data entry · SOP",
+      "description": "Maintenance that runs on what the machines say: plans on calendar, running hours or live condition, jobs on the technician's phone, spares before the job.",
+      "crumb": "Maintenance"
+    },
+    "/reporting": {
+      "title": "Automatic production reports, sealed and signed · SOP",
+      "description": "Shift, daily and monthly reports computed from what the plant already records, each with a window, an author, a number and a seal. No retyped spreadsheets.",
+      "crumb": "Enterprise Reporting"
+    },
+    "/for": {
+      "title": "Solutions by role and industry · SOP",
+      "description": "SOP for system integrators, plant managers, maintenance managers, groups with several plants, remote sites, water utilities and machine builders.",
+      "crumb": "Solutions"
+    },
+    "/for/system-integrators": {
+      "title": "SCADA platform for system integrators · SOP",
+      "description": "Sell one platform instead of five vendors: SCADA, MES, OEE, maintenance and reports. Engineer a line once, roll it out to every client, your name on each.",
+      "crumb": "For system integrators",
+      "parent": "/for"
+    },
+    "/for/remote-sites": {
+      "title": "Remote site monitoring: wells, pumps, solar · SOP",
+      "description": "One SCADA for every remote site: a collector on each site keeps every reading when the link drops, alarms reach the phone, the night is replayed at dawn.",
+      "crumb": "For remote sites",
+      "parent": "/for"
+    },
+    "/for/plant-managers": {
+      "title": "Plant performance software for plant managers · SOP",
+      "description": "Your plant today on one screen, in money: where the time went, energy per unit made, what breakdowns cost and the monthly report, built with your own team.",
+      "crumb": "For plant managers",
+      "parent": "/for"
+    },
+    "/for/water-utilities": {
+      "title": "SCADA for water utilities: pumps and reservoirs · SOP",
+      "description": "Reservoirs, pumping stations and treatment plants on one SCADA: energy per m³, pumps on running hours, alarms on the phone and sealed reports.",
+      "crumb": "For water utilities",
+      "parent": "/for"
+    },
+    "/for/multi-site-groups": {
+      "title": "Multi-site production monitoring for groups · SOP",
+      "description": "Every plant on one cloud: compare lines and plants on the same figures, roll standard engineering out from plant to plant and send group reports.",
+      "crumb": "For groups with several plants",
+      "parent": "/for"
+    },
+    "/for/machine-builders": {
+      "title": "SCADA and remote service for machine builders · SOP",
+      "description": "Ship every machine with its screens built in, maintenance plans from its type, remote service of the whole fleet and reports for your client.",
+      "crumb": "For machine builders",
+      "parent": "/for"
+    },
+    "/for/maintenance-managers": {
+      "title": "Maintenance software for maintenance managers · SOP",
+      "description": "The day's board, plans on calendar, running hours or live condition, the technician's phone, spares before the job, and maintenance counted in money.",
+      "crumb": "For maintenance managers",
+      "parent": "/for"
+    },
+    "/education": {
+      "title": "SCADA, MES and maintenance platform for education · SOP",
+      "description": "From the PLC and its tags to a complete maintenance set-up, the costs and every report, with AI on top: one platform your students open in a browser.",
+      "crumb": "Education"
+    },
+    "/ai": {
+      "title": "AI for SCADA: redraw old screens, ask your plant · SOP",
+      "description": "Copilot Designer draws an old screen again as a live page. Insights answers in plain words with your plant's own figures. The Assistant answers every how-to.",
+      "crumb": "SOP AI"
+    },
+    "/crew": {
+      "title": "We build your SCADA project with you · SOP",
+      "description": "A SACS IT expert engineer leads your project and builds it with his AI crew: a free study, each package in under 24 hours, delivered in a twin, merged on your yes.",
+      "crumb": "We build your project with you"
+    },
+    "/privacy": {
+      "title": "Privacy policy · SOP · SACS-IT",
+      "description": "How the SACS-IT website handles personal data: visit records, measurement only with your consent, your e-mails, and your rights.",
+      "crumb": "Privacy policy"
+    },
+    "/cookies": {
+      "title": "Cookie policy · SOP · SACS-IT",
+      "description": "The cookies the SACS-IT website uses: your cookie choice, and Google Analytics and Google Ads only if you accept.",
+      "crumb": "Cookie policy"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+@media (min-width:1181px){
+ .hx3.hx-frost.hx-v2 .hxc{right:min(var(--hx-r,6vw),6vw)}
+}
+
+.hx3.hx-frost.hx-v2 .hxc-tag{font-size:clamp(12px,1.9cqw,12.5px)}
+
+@media (min-width:1181px){
+ .hx3.hx-frost.hx-v2 .hxc{width:480px}
+}
+@media (min-width:1401px){
+ .hx3.hx-frost.hx-v2 .hxc{width:clamp(496px,max(26.6vw,calc(50.3vw - 447.6px)),840px)}
+}

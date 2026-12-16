@@ -1,0 +1,4 @@
+.r107{aspect-ratio:2546/1782}
+.nextcap .row.five{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media (max-width:820px){.nextcap .row.five{grid-template-columns:1fr 1fr}}
+.xhero.wallhero:after{content:"";position:absolute;left:0;right:0;top:0;height:170px;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(20,32,47,.97) 0,rgba(20,32,47,.9) 60%,rgba(20,32,47,0) 100%)}

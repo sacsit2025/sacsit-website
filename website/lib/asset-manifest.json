@@ -86,7 +86,7 @@
  "/assets/brand/sop-mark.svg": {
   "w": 319,
   "h": 362,
-  "bytes": 2443,
+  "bytes": 2447,
   "id": "sop-mark"
  },
  "/assets/brand/specs/clear-space-guide.png": {
@@ -278,7 +278,7 @@
  "/assets/brochure/cmms/CM-D1.svg": {
   "w": 1600,
   "h": 700,
-  "bytes": 4773,
+  "bytes": 4838,
   "id": "CM-D1"
  },
  "/assets/brochure/cmms/shot-dossier.png": {
@@ -326,13 +326,13 @@
  "/assets/brochure/ems/EM-05.svg": {
   "w": 1600,
   "h": 500,
-  "bytes": 3639,
+  "bytes": 3702,
   "id": "EM-05"
  },
  "/assets/brochure/ems/EM-07.svg": {
   "w": 1600,
   "h": 600,
-  "bytes": 3922,
+  "bytes": 3984,
   "id": "EM-07"
  },
  "/assets/brochure/ems/shot-batches-live.png": {
@@ -404,7 +404,7 @@
  "/assets/brochure/eps/EP-D1.svg": {
   "w": 1600,
   "h": 700,
-  "bytes": 2777,
+  "bytes": 2830,
   "id": "EP-D1"
  },
  "/assets/brochure/eps/shot-backlog.png": {
@@ -458,7 +458,7 @@
  "/assets/brochure/oem/OE-D1-site.svg": {
   "w": 1800,
   "h": 620,
-  "bytes": 10768,
+  "bytes": 10935,
   "id": "OE-D1-site"
  },
  "/assets/brochure/oem/shot-collectors.png": {
@@ -500,7 +500,7 @@
  "/assets/brochure/reports/RP-D2.svg": {
   "w": 1600,
   "h": 400,
-  "bytes": 2522,
+  "bytes": 2567,
   "id": "RP-D2"
  },
  "/assets/brochure/reports/shot-add-block.png": {
@@ -578,13 +578,13 @@
  "/assets/brochure/scada/SC-D1-site.svg": {
   "w": 1800,
   "h": 620,
-  "bytes": 10020,
+  "bytes": 10173,
   "id": "SC-D1-site"
  },
  "/assets/brochure/scada/SC-D2.svg": {
   "w": 1600,
   "h": 210,
-  "bytes": 4553,
+  "bytes": 4621,
   "id": "SC-D2"
  },
  "/assets/brochure/scada/shot-alarm-card.png": {
@@ -1088,7 +1088,7 @@
  "/assets/wb/WB-04.svg": {
   "w": 1600,
   "h": 900,
-  "bytes": 134634,
+  "bytes": 134639,
   "id": "WB-04-drawn"
  },
  "/assets/wb/WB-05.jpg": {
@@ -1202,37 +1202,37 @@
  "/assets/wb/WB-23.svg": {
   "w": 1600,
   "h": 1000,
-  "bytes": 54719,
+  "bytes": 54723,
   "id": "WB-23"
  },
  "/assets/wb/WB-24.svg": {
   "w": 1600,
   "h": 1000,
-  "bytes": 48155,
+  "bytes": 48160,
   "id": "WB-24"
  },
  "/assets/wb/WB-25.svg": {
   "w": 1600,
   "h": 1000,
-  "bytes": 35700,
+  "bytes": 35705,
   "id": "WB-25"
  },
  "/assets/wb/WB-26.svg": {
   "w": 1600,
   "h": 230,
-  "bytes": 5809,
+  "bytes": 5870,
   "id": "WB-26"
  },
  "/assets/wb/WB-27.svg": {
   "w": 1600,
   "h": 760,
-  "bytes": 114154,
+  "bytes": 114159,
   "id": "WB-27"
  },
  "/assets/wb/WB-29.svg": {
   "w": 1600,
   "h": 760,
-  "bytes": 71112,
+  "bytes": 71117,
   "id": "WB-29"
  }
 }

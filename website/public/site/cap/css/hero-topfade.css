@@ -1,0 +1,1 @@
+.xhero.wallhero:after{content:"";position:absolute;left:0;right:0;top:0;height:170px;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(20,32,47,.97) 0,rgba(20,32,47,.9) 60%,rgba(20,32,47,0) 100%)}

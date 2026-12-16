@@ -1,7 +1,19 @@
 import type { NextConfig } from "next";
-import createNextIntlPlugin from "next-intl/plugin";
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
 
-const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
+/**
+ * The site (10 Dec 2026) IS the mock pages: static files under public/site/<family>/, each answered at its
+ * address by a rewrite (the address stays /scada; no redirect). ONE list says which file answers which address:
+ * _newsite/site-map.json - the page lanes' checker (serve-site.mjs) and app/sitemap.ts read the same file.
+ * An address the site does not know gets public/site/404/index.html with the status 404 (app/[...unknown]/route.ts).
+ */
+const SITE_MAP: Record<string, string> = JSON.parse(
+  readFileSync(join(import.meta.dirname, "_newsite", "site-map.json"), "utf8"),
+);
+// the translated pages (16 Dec 2026): /fr, /ar, /de, /es + the path -> the page file, written by _newsite/i18n-build.py
+const I18N_MAP_FILE = join(import.meta.dirname, "_newsite", "site-map-i18n.json");
+const I18N_MAP: Record<string, string> = existsSync(I18N_MAP_FILE) ? JSON.parse(readFileSync(I18N_MAP_FILE, "utf8")) : {};
 
 const config: NextConfig = {
   reactStrictMode: true,
@@ -9,6 +21,10 @@ const config: NextConfig = {
   // this repo lives inside the SOP cockpit today and detaches later: trace from HERE, never from a
   // parent folder's lock file (Next warns about C:/Apps/sop/package-lock.json otherwise).
   outputFileTracingRoot: import.meta.dirname,
+  // the 404 route reads its page from public/ at run time: make sure the file travels with the function
+  outputFileTracingIncludes: {
+    "/\\[\\.\\.\\.unknown\\]": ["./public/site/404/index.html"],
+  },
   // `next dev` writes a "This is NOT the Next.js you know" block into the repo's CLAUDE.md and re-adds
   // it on every run. That file is this project's own instruction file, read first by every
   // session: a tool does not get to edit it. Opt out (Next reads `agentRules !== false`).
@@ -19,29 +35,51 @@ const config: NextConfig = {
     formats: ["image/avif", "image/webp"],
     deviceSizes: [390, 640, 768, 1024, 1200, 1440, 1920],
   },
-  // The site loads nothing from anywhere else: fonts, images and scripts are ours. The one exception is
-  // Cloudflare's Turnstile widget (D19) and Cloudflare Web Analytics (D20), both named here explicitly.
-  // D121 (2026-09-20): the Why SOP page left the site; its address goes to the Platform page, where its proofs live
+  // The old pages' addresses (10 Dec 2026): Platform, Why SOP and the partner pages left the site; the two partner
+  // pages that have a "Who it's for" page go there, the rest to Home. /en was the default locale's prefix.
   async redirects() {
     return [
-      { source: "/why-sop", destination: "/platform", permanent: true },
-      { source: "/:locale(en|fr|ar)/why-sop", destination: "/:locale/platform", permanent: true },
+      { source: "/platform", destination: "/", permanent: true },
+      { source: "/why-sop", destination: "/", permanent: true },
+      { source: "/partners", destination: "/", permanent: true },
+      { source: "/partners/erp-vendors", destination: "/", permanent: true },
+      { source: "/partners/ai-startups", destination: "/", permanent: true },
+      { source: "/partners/system-integrators", destination: "/for/system-integrators", permanent: true },
+      { source: "/partners/machine-builders", destination: "/for/machine-builders", permanent: true },
+      { source: "/en", destination: "/", permanent: true },
+      { source: "/en/:path*", destination: "/:path*", permanent: true },
     ];
   },
+  // beforeFiles: checked before public/ and every route, so nothing else can answer these addresses first
+  async rewrites() {
+    return {
+      beforeFiles: Object.entries({ ...SITE_MAP, ...I18N_MAP }).map(([source, file]) => ({ source, destination: "/" + file })),
+      afterFiles: [],
+      fallback: [],
+    };
+  },
+  // The site loads nothing from anywhere else: fonts, images and scripts are ours. The one exception is
+  // Cloudflare's Turnstile widget (D19) and Cloudflare Web Analytics (D20), both named here explicitly.
   async headers() {
+    // 16 Dec 2026: Google's tag (analytics + Ads conversions, _newsite/consent.js) is allowed; it loads only once seo.json carries IDs.
     const csp = [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com https://static.cloudflareinsights.com",
+      "script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com https://static.cloudflareinsights.com https://*.googletagmanager.com https://www.googleadservices.com https://www.google.com https://googleads.g.doubleclick.net",
       "style-src 'self' 'unsafe-inline'",
-      "img-src 'self' data:",
+      "img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://googleads.g.doubleclick.net https://www.google.com https://*.google.com",
       "font-src 'self'",
-      "connect-src 'self' https://cloudflareinsights.com",
-      "frame-src https://challenges.cloudflare.com",
+      "connect-src 'self' https://cloudflareinsights.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.google.com https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com https://*.doubleclick.net",
+      "frame-src https://challenges.cloudflare.com https://td.doubleclick.net https://www.googletagmanager.com",
       "form-action 'self'",
       "base-uri 'self'",
       "object-src 'none'",
       "frame-ancestors 'none'",
     ].join("; ");
+    // The pages' own files keep their names from the mocks (no hash in them): a font never changes in place, so it
+    // is cached for a year; css, js and pictures for a day (then served while refreshed for a week), so a fix
+    // reaches a returning visitor the next day instead of next year.
+    const day = "public, max-age=86400, stale-while-revalidate=604800";
+    const year = "public, max-age=31536000, immutable";
     return [
       {
         source: "/:path*",
@@ -56,10 +94,22 @@ const config: NextConfig = {
       },
       {
         source: "/fonts/:path*",
-        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+        headers: [{ key: "Cache-Control", value: year }],
+      },
+      {
+        source: "/site/:family/fonts/:file*",
+        headers: [{ key: "Cache-Control", value: year }],
+      },
+      {
+        source: "/site/:family/:kind(css|js|img)/:file*",
+        headers: [{ key: "Cache-Control", value: day }],
+      },
+      {
+        source: "/site/chrome/:file*",
+        headers: [{ key: "Cache-Control", value: day }],
       },
     ];
   },
 };
 
-export default withNextIntl(config);
+export default config;
