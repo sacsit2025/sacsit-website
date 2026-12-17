@@ -19,7 +19,7 @@ gtag('js',new Date());for(var i=0;i<ids.length;i++)gtag('config',ids[i]);
 var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(ids[0]);document.head.appendChild(g);
 document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
 if(h.indexOf('portal.sacsit.com/signup')>=0)gtag('event','start_free_click',{link_text:(a.textContent||'').trim().slice(0,60)});
-else if(h==='/crew'||h.indexOf('/crew#')===0)gtag('event','meet_crew_click',{link_text:(a.textContent||'').trim().slice(0,60)});
+else if(/^\/(?:(?:fr|de|es|ar)\/)?crew(?:#|$)/.test(h))gtag('event','meet_crew_click',{link_text:(a.textContent||'').trim().slice(0,60)});
 else if(h.indexOf('mailto:')===0)gtag('event','mail_click');},true);
 if(s||!NEED)return;
 function bar(){var b=document.createElement('div');b.className='sop-cb';b.setAttribute('role','dialog');b.setAttribute('aria-label','Cookies');

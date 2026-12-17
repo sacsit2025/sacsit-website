@@ -301,12 +301,14 @@
     { n: 'OPC UA', s: 'READ · WRITE', i: 'srv' },
     { n: 'OPC DA', s: 'WINDOWS', i: 'srv' }
   ];
+  var BAC = { n: 'BACnet/IP', s: 'BUILDINGS · COV', i: 'bld' };
   function mk(tag, a, parent) { var e = document.createElementNS(NS, tag); for (var k in a) e.setAttribute(k, a[k]); (parent || svg).appendChild(e); return e; }
   function tx(x, y, t, a, parent) { var e = mk('text', Object.assign({ x: x, y: y }, a), parent); e.textContent = t; return e; }
   function icon(kind, x, y, c) {
     var g = mk('g', { fill: 'none', stroke: c, 'stroke-width': 1.6, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
     if (kind === 'plc') { mk('rect', { x: x, y: y, width: 22, height: 18, rx: 2.5 }, g); mk('path', { d: 'M' + (x + 4) + ' ' + (y + 5) + 'h3M' + (x + 4) + ' ' + (y + 9) + 'h3M' + (x + 4) + ' ' + (y + 13) + 'h3M' + (x + 11) + ' ' + (y + 4) + 'v10M' + (x + 16) + ' ' + (y + 4) + 'v10' }, g); }
     else if (kind === 'net') { mk('circle', { cx: x + 4, cy: y + 9, r: 3 }, g); mk('circle', { cx: x + 18, cy: y + 3, r: 3 }, g); mk('circle', { cx: x + 18, cy: y + 15, r: 3 }, g); mk('path', { d: 'M' + (x + 7) + ' ' + (y + 8) + 'l8-4M' + (x + 7) + ' ' + (y + 10) + 'l8 4' }, g); }
+    else if (kind === 'bld') { mk('rect', { x: x + 3, y: y, width: 16, height: 18, rx: 1.5 }, g); mk('path', { d: 'M' + (x + 7) + ' ' + (y + 4) + 'h2M' + (x + 13) + ' ' + (y + 4) + 'h2M' + (x + 7) + ' ' + (y + 8) + 'h2M' + (x + 13) + ' ' + (y + 8) + 'h2M' + (x + 7) + ' ' + (y + 12) + 'h2M' + (x + 13) + ' ' + (y + 12) + 'h2M' + (x + 10) + ' ' + (y + 18) + 'v-3h2v3' }, g); }
     else if (kind === 'meter') { mk('circle', { cx: x + 11, cy: y + 9, r: 9 }, g); mk('path', { d: 'M' + (x + 11) + ' ' + (y + 9) + 'l5-4' }, g); }
     else { mk('rect', { x: x, y: y, width: 22, height: 7.5, rx: 2 }, g); mk('rect', { x: x, y: y + 10.5, width: 22, height: 7.5, rx: 2 }, g); mk('path', { d: 'M' + (x + 4) + ' ' + (y + 3.7) + 'h2M' + (x + 4) + ' ' + (y + 14.2) + 'h2' }, g); }
   }
@@ -318,21 +320,24 @@
     if (name === layout) return; layout = name;
     while (svg.firstChild) svg.removeChild(svg.firstChild);
     paths = []; dots = [];
-    var W = wide ? 1200 : 400, H = wide ? 300 : 690;
+    var W = wide ? 1200 : 400, H = wide ? 300 : 726;
     svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
     var col, srv, cards = [];
     if (wide) {
       var x = 10, sw = (1180 - 7 * 12) / 8;
       DEV.forEach(function (d) { var w = sw * (d.w || 1) + 12 * ((d.w || 1) - 1); cards.push({ d: d, x: x, y: 10, w: w, h: 104 }); x += w + 12; });
       col = { x: 420, y: 196, w: 360, h: 58 }; srv = { x: 930, y: 204, w: 200, h: 42 };
+      cards.push({ d: BAC, x: 220, y: 176, w: 150, h: 104, wire: 'M370 228 H420' });
     } else {
       cards.push({ d: DEV[0], x: 10, y: 8, w: 380, h: 78 });
-      for (var i = 1; i < DEV.length; i++) { var r = Math.floor((i - 1) / 2), c = (i - 1) % 2; cards.push({ d: DEV[i], x: c ? 210 : 10, y: 100 + r * 86, w: 180, h: 74 }); }
-      col = { x: 90, y: 384, w: 220, h: 54 }; srv = { x: 130, y: 486, w: 140, h: 40 };
+      var NR = DEV.slice(1).concat([BAC]);
+      for (var i = 0; i < NR.length; i++) { var r = Math.floor(i / 2), c = i % 2; var solo = i === NR.length - 1 && !c; cards.push({ d: NR[i], x: c ? 210 : 10, y: 100 + r * 86, w: solo ? 380 : 180, h: 74 }); }
+      col = { x: 90, y: 470, w: 220, h: 54 }; srv = { x: 130, y: 572, w: 140, h: 40 };
     }
     cards.forEach(function (k, i) {
       var cx = k.x + k.w / 2, from, pts;
-      if (wide) { from = [cx, k.y + k.h]; var tx0 = col.x + 30 + i * (col.w - 60) / (cards.length - 1); pts = 'M' + from[0] + ' ' + from[1] + ' C' + from[0] + ' ' + (from[1] + 50) + ' ' + tx0 + ' ' + (col.y - 50) + ' ' + tx0 + ' ' + col.y; }
+      if (k.wire) pts = k.wire;
+      else if (wide) { from = [cx, k.y + k.h]; var tx0 = col.x + 30 + i * (col.w - 60) / (DEV.length - 1); pts = 'M' + from[0] + ' ' + from[1] + ' C' + from[0] + ' ' + (from[1] + 50) + ' ' + tx0 + ' ' + (col.y - 50) + ' ' + tx0 + ' ' + col.y; }
       else if (i === 0) { pts = 'M200 ' + (k.y + k.h) + ' V' + col.y; }
       else { var ex = k.x < 200 ? k.x + k.w : k.x, ey = k.y + k.h / 2; pts = 'M' + ex + ' ' + ey + ' H200 V' + col.y; }
       var p = mk('path', { d: pts, fill: 'none', stroke: 'rgba(70,195,238,.45)', 'stroke-width': 1.8, 'stroke-dasharray': '4 5' });
@@ -354,21 +359,14 @@
     mk('rect', { x: srv.x, y: srv.y, width: srv.w, height: srv.h, rx: 10, fill: '#0a2234', stroke: CY, 'stroke-width': 1.4 });
     tx(srv.x + srv.w / 2, srv.y + srv.h / 2 + 6, 'SOP server', { 'text-anchor': 'middle', fill: '#fff', 'font-size': wide ? 17 : 15, 'font-weight': 500 });
 
-    var sb = wide ? { x: 10, y: 176, w: 360, h: 116 } : { x: 10, y: 548, w: 380, h: 132 };
+    var sb = wide ? { x: 10, y: 176, w: 198, h: 116 } : { x: 10, y: 634, w: 380, h: 82 };
     var AM = '#f3c969', g0 = mk('g', { 'class': 'cl-soon' });
     mk('rect', { x: sb.x, y: sb.y, width: sb.w, height: sb.h, rx: 11, fill: 'rgba(14,36,54,.45)', stroke: 'rgba(243,201,105,.45)', 'stroke-width': 1.2, 'stroke-dasharray': '5 5' }, g0);
-    mk('rect', { x: sb.x + 12, y: sb.y + 10, width: 178, height: 20, rx: 10, fill: 'rgba(243,201,105,.14)', stroke: 'rgba(243,201,105,.6)' }, g0);
-    tx(sb.x + 101, sb.y + 24, 'SOON · FEBRUARY 2027', { 'class': 'mono', 'text-anchor': 'middle', fill: AM, 'font-size': 10.5, 'letter-spacing': '.08em', 'font-weight': 600 }, g0);
-    var ly = sb.y + (wide ? 40 : 44);
-    mk('rect', { x: sb.x + 12, y: ly, width: 112, height: 32, rx: 7, fill: 'none', stroke: 'rgba(255,255,255,.5)', 'stroke-width': 1.3 }, g0);
-    mk('path', { d: 'M' + (sb.x + 20) + ' ' + (ly + 9) + ' q 10 -7 22 0', fill: 'none', stroke: AM, 'stroke-width': 1.6, 'stroke-linecap': 'round' }, g0);
-    var wm = tx(sb.x + 22, ly + 24, '', { fill: '#fff', 'font-size': 19, 'font-weight': 700, 'letter-spacing': '.01em' }, g0);
-    var t1 = document.createElementNS(NS, 'tspan'); t1.textContent = 'BAC'; wm.appendChild(t1);
-    var t2 = document.createElementNS(NS, 'tspan'); t2.textContent = 'net'; t2.setAttribute('font-weight', '400'); t2.setAttribute('font-style', 'italic'); t2.setAttribute('fill', 'rgba(255,255,255,.78)'); wm.appendChild(t2);
-    tx(sb.x + 138, ly + 23, 'BACnet/IP', { fill: 'rgba(255,255,255,.88)', 'font-size': wide ? 19 : 18, 'font-weight': 600 }, g0);
-    var iy = sb.y + sb.h - (wide ? 36 : 40), cw = wide ? 162 : 172;
+    mk('rect', { x: sb.x + 10, y: sb.y + 10, width: 178, height: 20, rx: 10, fill: 'rgba(243,201,105,.14)', stroke: 'rgba(243,201,105,.6)' }, g0);
+    tx(sb.x + 99, sb.y + 24, 'SOON · FEBRUARY 2027', { 'class': 'mono', 'text-anchor': 'middle', fill: AM, 'font-size': 10.5, 'letter-spacing': '.08em', 'font-weight': 600 }, g0);
+    var cw = 174;
     ['IEC 60870-5-104', 'IEC 61850'].forEach(function (n, i) {
-      var cx0 = sb.x + 12 + i * (cw + 10);
+      var cx0 = wide ? sb.x + 12 : sb.x + 12 + i * (cw + 8), iy = wide ? sb.y + 44 + i * 34 : sb.y + 44;
       mk('rect', { x: cx0, y: iy, width: cw, height: 26, rx: 7, fill: 'rgba(243,201,105,.06)', stroke: 'rgba(243,201,105,.45)', 'stroke-dasharray': '3 3' }, g0);
       mk('path', { d: 'M' + (cx0 + 15) + ' ' + (iy + 6) + 'l-4 8h5l-3 7', fill: 'none', stroke: AM, 'stroke-width': 1.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, g0);
       tx(cx0 + 26, iy + 17.5, n, { 'class': 'mono', fill: 'rgba(255,255,255,.85)', 'font-size': 11.5, 'letter-spacing': '.03em' }, g0);

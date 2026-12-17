@@ -53,8 +53,8 @@
       "parent": "/for"
     },
     "/for/remote-sites": {
-      "title": "Remote SCADA monitoring: wells, pumps, solar · SOP",
-      "description": "Remote SCADA monitoring software: a collector on each site keeps every reading when the link drops, alarms reach the phone, every site is on one screen.",
+      "title": "Remote SCADA monitoring and telemetry software · SOP",
+      "description": "Remote SCADA monitoring software: telemetry from the RTUs and PLCs of every far site, no reading lost when the link drops, alarms on the phone.",
       "crumb": "For remote sites",
       "parent": "/for"
     },
@@ -65,9 +65,15 @@
       "parent": "/for"
     },
     "/for/water-utilities": {
-      "title": "SCADA software for water and wastewater utilities · SOP",
-      "description": "One SCADA for reservoirs, pumping stations and treatment plants: telemetry, alarms on the phone, energy per m³, pump maintenance and sealed reports.",
+      "title": "Water SCADA and telemetry software for utilities · SOP",
+      "description": "Water SCADA software: telemetry for reservoirs, SCADA for pumping stations and treatment plants, alarms on the phone, energy per m³, sealed reports.",
       "crumb": "For water utilities",
+      "parent": "/for"
+    },
+    "/for/buildings": {
+      "title": "Building management software (BMS) with BACnet · SOP",
+      "description": "Chillers, air handlers, boilers and meters of every building on one screen, over BACnet/IP: alarms, energy, maintenance, AI.",
+      "crumb": "For buildings",
       "parent": "/for"
     },
     "/for/multi-site-groups": {
@@ -94,14 +100,19 @@
       "crumb": "Education"
     },
     "/ai": {
-      "title": "AI for SCADA and MES in your factory · SOP",
-      "description": "Ask why production stopped: SOP AI answers from your factory's own SCADA and MES figures, in plain words. It also redraws your old SCADA screens, live.",
+      "title": "Industrial AI for SCADA and manufacturing · SOP",
+      "description": "Industrial AI for SCADA and MES: ask why production stopped and get the answer from your factory's own figures. It also redraws your old SCADA screens.",
       "crumb": "SOP AI"
     },
     "/crew": {
       "title": "SCADA integration: we build your project with you · SOP",
       "description": "SCADA and MES integration, done with you: a SACS IT engineer and his AI crew, a free study, each package in under 24 hours, in a twin, merged on your yes.",
       "crumb": "We build your project with you"
+    },
+    "/scada-mes": {
+      "title": "SCADA and MES software in one, with AI on top · SOP",
+      "description": "Web SCADA and HMI with MES, OEE, maintenance and reports built in. AI answers across all five. Replace your old SCADA, or keep it and add SOP beside it.",
+      "crumb": "SCADA and MES in one product"
     },
     "/privacy": {
       "title": "Privacy policy · SOP · SACS-IT",

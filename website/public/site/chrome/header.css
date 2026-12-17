@@ -15,7 +15,7 @@ body>header .mtry{display:none}
 @media (max-width:820px){body>header .mtry{display:inline-block}}
 @media (max-width:380px){body>header .lock .word{display:none}}
 
-@media (min-width:1024px){body>header .panel.whofor .cols{row-gap:18px}}
+@media (min-width:1024px){body>header .panel.whofor .cols{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:18px}}
 
 @media (min-width:821px) and (max-width:1023px){
  body>header nav{display:none}

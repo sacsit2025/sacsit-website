@@ -49,6 +49,8 @@ const config: NextConfig = {
       // 17 Dec 2026: the module is called MES (Manufacturing Execution System); its old address, in every language
       { source: "/ems", destination: "/mes", permanent: true },
       { source: "/:lang(fr|de|es)/ems", destination: "/:lang/mes", permanent: true },
+      // 18 Dec 2026: the landing page /scada-mes exists in English and French only; German and Spanish addresses go to the English page
+      { source: "/:lang(de|es)/scada-mes", destination: "/scada-mes", permanent: true },
       { source: "/en", destination: "/", permanent: true },
       { source: "/en/:path*", destination: "/:path*", permanent: true },
     ];

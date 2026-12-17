@@ -10,13 +10,14 @@
   "/for/system-integrators": "site/for/system-integrator.html",
   "/for/remote-sites": "site/for/remote-sites.html",
   "/for/plant-managers": "site/for/plant-manager.html",
-  "/for/water-utilities": "site/for/water-utility.html",
+  "/for/water-utilities": "site/for/water-utility.html", "/for/buildings": "site/for/buildings.html",
   "/for/multi-site-groups": "site/for/multi-site-group.html",
   "/for/machine-builders": "site/for/machine-builder.html",
   "/for/maintenance-managers": "site/for/maintenance-manager.html",
   "/education": "site/edu/index.html",
   "/ai": "site/ai/index.html",
   "/crew": "site/crew/index.html",
+  "/scada-mes": "site/lp/scada-mes.html",
   "/privacy": "site/legal/privacy.html",
   "/cookies": "site/legal/cookies.html"
 }
