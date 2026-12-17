@@ -9,8 +9,8 @@
   "google_site_verification": "",
   "pages": {
     "/": {
-      "title": "SOP · SCADA, MES, OEE and maintenance in one platform",
-      "description": "The SCADA Open Platform: SCADA, orders and batches, OEE and energy, maintenance and reports on one database. Start free in your own cloud, then your own server.",
+      "title": "SCADA, MES, OEE and maintenance, with AI on top · SOP",
+      "description": "One factory platform: SCADA, MES, OEE, maintenance and reports on one database, with an AI that answers from your production's own figures. Start free.",
       "software": true
     },
     "/capabilities": {
@@ -21,10 +21,10 @@
       "description": "Browser-based SCADA: synoptics, alarms, trends and a historian, drawn once and served live on the wall, the desk and the phone. Reads your PLCs. Start free.",
       "crumb": "SCADA"
     },
-    "/ems": {
+    "/mes": {
       "title": "MES software: orders, recipes and batches · SOP",
-      "description": "An Execution Manufacturing System on the SCADA's own database: the plant model, signed recipes, orders on the calendar, batches and the record. Start free.",
-      "crumb": "Execution Manufacturing System"
+      "description": "A Manufacturing Execution System (MES) on the SCADA's own database: factory model, signed recipes, orders on the calendar, batches and the record. Start free.",
+      "crumb": "Manufacturing Execution System"
     },
     "/eps": {
       "title": "OEE, downtime and energy tracking software · SOP",
@@ -33,74 +33,74 @@
     },
     "/maintenance": {
       "title": "CMMS: maintenance software with no data entry · SOP",
-      "description": "Maintenance that runs on what the machines say: plans on calendar, running hours or live condition, jobs on the technician's phone, spares before the job.",
+      "description": "Maintenance software (CMMS) that runs on what the machines say: plans on running hours or live condition, work orders on the phone, spare parts in time.",
       "crumb": "Maintenance"
     },
     "/reporting": {
-      "title": "Automatic production reports, sealed and signed · SOP",
-      "description": "Shift, daily and monthly reports computed from what the plant already records, each with a window, an author, a number and a seal. No retyped spreadsheets.",
+      "title": "Production reporting software, sealed and signed · SOP",
+      "description": "Production reporting software: shift, daily and monthly reports computed from your SCADA's own data, each with an author, a number and a seal. No spreadsheets.",
       "crumb": "Enterprise Reporting"
     },
     "/for": {
-      "title": "Solutions by role and industry · SOP",
-      "description": "SOP for system integrators, plant managers, maintenance managers, groups with several plants, remote sites, water utilities and machine builders.",
+      "title": "Industrial software for factories and utilities · SOP",
+      "description": "SCADA and MES software for system integrators, plant managers, maintenance managers, multi-site groups, remote sites, water utilities and machine builders.",
       "crumb": "Solutions"
     },
     "/for/system-integrators": {
-      "title": "SCADA platform for system integrators · SOP",
-      "description": "Sell one platform instead of five vendors: SCADA, MES, OEE, maintenance and reports. Engineer a line once, roll it out to every client, your name on each.",
+      "title": "SCADA and MES platform for system integrators · SOP",
+      "description": "For industrial automation and SCADA integrators: SCADA, MES, OEE, maintenance and reports in one platform. Engineer a line once, roll it out to every client.",
       "crumb": "For system integrators",
       "parent": "/for"
     },
     "/for/remote-sites": {
-      "title": "Remote site monitoring: wells, pumps, solar · SOP",
-      "description": "One SCADA for every remote site: a collector on each site keeps every reading when the link drops, alarms reach the phone, the night is replayed at dawn.",
+      "title": "Remote SCADA monitoring: wells, pumps, solar · SOP",
+      "description": "Remote SCADA monitoring software: a collector on each site keeps every reading when the link drops, alarms reach the phone, every site is on one screen.",
       "crumb": "For remote sites",
       "parent": "/for"
     },
     "/for/plant-managers": {
-      "title": "Plant performance software for plant managers · SOP",
-      "description": "Your plant today on one screen, in money: where the time went, energy per unit made, what breakdowns cost and the monthly report, built with your own team.",
+      "title": "Factory performance software for plant managers · SOP",
+      "description": "Your factory on one screen, in money: production, downtime, OEE, energy and breakdown costs, read live from your machines by SCADA and MES in one platform.",
       "crumb": "For plant managers",
       "parent": "/for"
     },
     "/for/water-utilities": {
-      "title": "SCADA for water utilities: pumps and reservoirs · SOP",
-      "description": "Reservoirs, pumping stations and treatment plants on one SCADA: energy per m³, pumps on running hours, alarms on the phone and sealed reports.",
+      "title": "SCADA software for water and wastewater utilities · SOP",
+      "description": "One SCADA for reservoirs, pumping stations and treatment plants: telemetry, alarms on the phone, energy per m³, pump maintenance and sealed reports.",
       "crumb": "For water utilities",
       "parent": "/for"
     },
     "/for/multi-site-groups": {
-      "title": "Multi-site production monitoring for groups · SOP",
-      "description": "Every plant on one cloud: compare lines and plants on the same figures, roll standard engineering out from plant to plant and send group reports.",
-      "crumb": "For groups with several plants",
+      "title": "Multi-site factory monitoring: SCADA, MES and OEE · SOP",
+      "description": "Every factory of the group on one cloud: compare lines and sites on the same production, OEE and energy figures, and send group reports.",
+      "crumb": "Multi-site factory groups",
       "parent": "/for"
     },
     "/for/machine-builders": {
       "title": "SCADA and remote service for machine builders · SOP",
-      "description": "Ship every machine with its screens built in, maintenance plans from its type, remote service of the whole fleet and reports for your client.",
+      "description": "SCADA software for machine builders: every machine ships with its screens built in, its maintenance plans, remote service of the fleet and client reports.",
       "crumb": "For machine builders",
       "parent": "/for"
     },
     "/for/maintenance-managers": {
-      "title": "Maintenance software for maintenance managers · SOP",
-      "description": "The day's board, plans on calendar, running hours or live condition, the technician's phone, spares before the job, and maintenance counted in money.",
+      "title": "CMMS for factories: industrial maintenance software · SOP",
+      "description": "CMMS connected to your SCADA: preventive maintenance on running hours or live machine condition, work orders on the technician's phone, spare parts and costs.",
       "crumb": "For maintenance managers",
       "parent": "/for"
     },
     "/education": {
-      "title": "SCADA, MES and maintenance platform for education · SOP",
-      "description": "From the PLC and its tags to a complete maintenance set-up, the costs and every report, with AI on top: one platform your students open in a browser.",
+      "title": "Industrial automation training: SCADA, MES, CMMS · SOP",
+      "description": "Industrial automation training on real software: from the PLC and its tags to maintenance, costs and every report, with AI on top, in your students' browser.",
       "crumb": "Education"
     },
     "/ai": {
-      "title": "AI for SCADA: redraw old screens, ask your plant · SOP",
-      "description": "Copilot Designer draws an old screen again as a live page. Insights answers in plain words with your plant's own figures. The Assistant answers every how-to.",
+      "title": "AI for SCADA and MES in your factory · SOP",
+      "description": "Ask why production stopped: SOP AI answers from your factory's own SCADA and MES figures, in plain words. It also redraws your old SCADA screens, live.",
       "crumb": "SOP AI"
     },
     "/crew": {
-      "title": "We build your SCADA project with you · SOP",
-      "description": "A SACS IT expert engineer leads your project and builds it with his AI crew: a free study, each package in under 24 hours, delivered in a twin, merged on your yes.",
+      "title": "SCADA integration: we build your project with you · SOP",
+      "description": "SCADA and MES integration, done with you: a SACS IT engineer and his AI crew, a free study, each package in under 24 hours, in a twin, merged on your yes.",
       "crumb": "We build your project with you"
     },
     "/privacy": {

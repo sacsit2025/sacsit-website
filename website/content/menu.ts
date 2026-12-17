@@ -43,7 +43,7 @@ export const CAPABILITIES: MenuColumn[] = [
     ],
   },
   {
-    name: "Execution Manufacturing System",
+    name: "Manufacturing Execution System",
     anchor: "ems",
     promise: "The line runs its own orders.",
     all: "The whole capability",
@@ -117,7 +117,7 @@ export const PARTNERS: MenuColumn[] = [
       { label: "The SCADA, live to the phone", key: "scada" },
       { label: "TimeLens and Tag Lens", key: "lenses" },
       { label: "The editor and the engine", key: "editor" },
-      { label: "EMS, CMMS and EPS, with the SCADA", key: "modules" },
+      { label: "MES, CMMS and EPS, with the SCADA", key: "modules" },
       { label: "A reporting engine, not a report server", key: "reports" },
       { label: "Who you sell to: ten situations", key: "situations" },
       { label: "What you sell, what you earn", key: "packages" },

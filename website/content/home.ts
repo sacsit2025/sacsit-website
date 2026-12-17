@@ -251,7 +251,7 @@ export const hero: HeroBand = {
 export const platform: PlatformBand = {
   kicker: "The platform",
   h2: "One platform. Born integrated.",
-  lead: "SCADA, Execution Manufacturing System, Equipment Performance System, maintenance and Enterprise Reporting are not five products that talk to each other through connectors. They were born on one database, in the same transaction, under the same rights: what the operator watches, what the line runs, what maintenance plans and what the auditor signs are the same rows — so they cannot disagree, and there is nothing to connect, because there is nothing to connect.",
+  lead: "SCADA, Manufacturing Execution System, Equipment Performance System, maintenance and Enterprise Reporting are not five products that talk to each other through connectors. They were born on one database, in the same transaction, under the same rights: what the operator watches, what the line runs, what maintenance plans and what the auditor signs are the same rows — so they cannot disagree, and there is nothing to connect, because there is nothing to connect.",
   link: {
     label: "Discover the platform",
     href: href("platform"),
@@ -380,7 +380,7 @@ export const capabilities: CapabilitiesBand = {
   id: "capabilities",
   kicker: "Capabilities",
   h2: "Five capabilities. One platform.",
-  lead: "SCADA first — the plant's screens, alarms, trends and history — then the four business capabilities born on the same rows: Execution Manufacturing System, Equipment Performance System, maintenance and Enterprise Reporting.",
+  lead: "SCADA first — the plant's screens, alarms, trends and history — then the four business capabilities born on the same rows: Manufacturing Execution System, Equipment Performance System, maintenance and Enterprise Reporting.",
   index: [
     {
       n: "01",
@@ -389,7 +389,7 @@ export const capabilities: CapabilitiesBand = {
     },
     {
       n: "02",
-      name: "Execution Manufacturing System",
+      name: "Manufacturing Execution System",
       href: "#cap-ems",
     },
     {
@@ -533,7 +533,7 @@ export const capabilities: CapabilitiesBand = {
       id: "cap-ems",
       n: "02",
       of: "05",
-      name: "Execution Manufacturing System",
+      name: "Manufacturing Execution System",
       promise: "The line runs its own orders.",
       plate: {
         path: "knowledge/assets/wb/WB-06.jpg",
@@ -765,7 +765,7 @@ export const differences: DifferencesBand = {
 export const licence: LicenceBand = {
   kicker: "The licence",
   h2: "One platform, one licence per line you deploy.",
-  text: "Perpetual, per deployed line, on your own hardware or on the cloud backbone. The business capabilities — Execution Manufacturing System, Equipment Performance System, maintenance — per line, per year, support and updates inside. Full figures in the SOP Price List, through your partner.",
+  text: "Perpetual, per deployed line, on your own hardware or on the cloud backbone. The business capabilities — Manufacturing Execution System, Equipment Performance System, maintenance — per line, per year, support and updates inside. Full figures in the SOP Price List, through your partner.",
   link: {
     label: "How the licence works",
     href: "#write",
@@ -819,7 +819,7 @@ export const audiences: AudiencesBand = {
           },
           title: "A SCADA at end of life",
           trigger: "The renewal invoice, an unsupported Windows, a discontinued version.",
-          text: "Migration line by line, the PLCs kept; the record, EMS and CMMS arrive with the migration, not as three more products.",
+          text: "Migration line by line, the PLCs kept; the record, MES and CMMS arrive with the migration, not as three more products.",
         },
         {
           plate: {
@@ -828,7 +828,7 @@ export const audiences: AudiencesBand = {
           },
           title: "A plant that sees its line and knows nothing about last night",
           trigger: "\"We see the line. We know nothing about last night's production, or when that pump was serviced.\"",
-          text: "The complete EMS and CMMS on the existing PLCs; the whole plant on one database with no integration project.",
+          text: "The complete MES and CMMS on the existing PLCs; the whole plant on one database with no integration project.",
         },
         {
           plate: {
@@ -950,10 +950,10 @@ export const material: MaterialBand = {
     },
     {
       id: "ems",
-      title: "EMS · Execution Manufacturing System",
+      title: "MES · Manufacturing Execution System",
       meta: "pdf · 16 pages",
       cover: [
-        "EMS",
+        "MES",
         "MODULE",
       ],
     },

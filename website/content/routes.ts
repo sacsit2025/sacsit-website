@@ -24,7 +24,7 @@ export interface Route {
 export const ROUTES: Route[] = [
   { slug: "02-platform", path: "platform", nav: "platform", anchor: "platform", name: "Platform" },
   { slug: "03-scada", path: "scada", nav: "capabilities", anchor: "scada", name: "SCADA" },
-  { slug: "04-ems", path: "ems", nav: "capabilities", anchor: "ems", name: "Execution Manufacturing System" },
+  { slug: "04-ems", path: "mes", nav: "capabilities", anchor: "ems", name: "Manufacturing Execution System" },
   { slug: "05-eps", path: "eps", nav: "capabilities", anchor: "eps", name: "Equipment Performance System" },
   { slug: "06-maintenance", path: "maintenance", nav: "capabilities", anchor: "cmms", name: "Maintenance" },
   { slug: "07-reporting", path: "reporting", nav: "capabilities", anchor: "reporting", name: "Enterprise Reporting" },

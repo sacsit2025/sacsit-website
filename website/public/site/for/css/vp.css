@@ -150,3 +150,6 @@ body[data-scrolled="1"] .secnav{top:68px}
 .secnav a.all.on{color:var(--navy);background:var(--cyan);border-color:transparent;font-weight:600}
 
 .band.xs:before,.vask:before{--wvi:682px;--wvo:730px}
+
+.vhero .vin{width:100%;max-width:none;padding-left:calc(max(0px,(100% - var(--container))/2) + clamp(16px,3vw,40px));padding-right:calc(max(0px,(100% - 1600px)/2) + clamp(16px,3vw,40px))}
+@media (min-width:821px){.vhero h1.long{font-size:clamp(2rem,2.85vw,3rem);max-width:20ch}}

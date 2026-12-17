@@ -2,7 +2,7 @@
   "/": "site/home/index.html",
   "/capabilities": "site/cap/index.html",
   "/scada": "site/cap/scada.html",
-  "/ems": "site/cap/ems.html",
+  "/mes": "site/cap/ems.html",
   "/eps": "site/cap/eps.html",
   "/maintenance": "site/cap/maintenance.html",
   "/reporting": "site/cap/reporting.html",

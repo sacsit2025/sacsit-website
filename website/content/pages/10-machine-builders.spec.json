@@ -618,7 +618,7 @@
    "chips": [
     "SCADA",
     "REPORTS",
-    "EMS",
+    "MES",
     "EPS",
     "CMMS"
    ],
@@ -788,7 +788,7 @@
      "the remote assistance contract, the on-premises server installed and kept by you"
     ]
    ],
-   "note": "One platform, one licence per line you deploy: perpetual, per deployed line, on the cloud backbone or on the client's own server; the business capabilities — Execution Manufacturing System, Equipment Performance System, maintenance — per line, per year, support and updates inside. Commissioning, the type package, remote assistance, the optimisation visit and the on-premises server option are entirely yours."
+   "note": "One platform, one licence per line you deploy: perpetual, per deployed line, on the cloud backbone or on the client's own server; the business capabilities — Manufacturing Execution System, Equipment Performance System, maintenance — per line, per year, support and updates inside. Commissioning, the type package, remote assistance, the optimisation visit and the on-premises server option are entirely yours."
   },
   {
    "type": "chooser",

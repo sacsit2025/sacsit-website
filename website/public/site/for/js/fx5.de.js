@@ -526,7 +526,7 @@
     var D = [5500, 5500, 5500, 5500, 5500], T0 = [], TOT = 0, ph = -1;
     D.forEach(function (d) { T0.push(TOT); TOT += d; });
     var SHORT = ["Normal: the server serves every screen", "Die Verbindung bricht ab: Server nicht erreichbar", "Der Collector übernimmt die Bildschirme",
-      "Server nicht erreichbar? Die Anlage behält ihren Bildschirm.", "Die Verbindung ist zurück: die Historie holt auf"];
+      "Server nicht erreichbar? Die Fabrik behält ihren Bildschirm.", "Die Verbindung ist zurück: die Historie holt auf"];
     var show = bar(fx, D.length, function (k) { t = T0[k] + 1; });
     if (reduce) t = T0[3] + 1500;
     var temp = 86.4, speed = 412, ang = 0, lvl = .58, tr = [], trT = 0;

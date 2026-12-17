@@ -456,7 +456,7 @@
       return wide ? x.replace(" °C", "°").replace(" /h", "").replace(" bar", " b") : x.replace(" °C", "").replace(" /h", "").replace(" bar", "");
     }
     var cap = fx.querySelector(".fxcap");
-    if (cap) cap.textContent = "One server far away, three plants, every screen: each value crosses the whole road in well under a second";
+    if (cap) cap.textContent = "One server far away, three factories, every screen: each value crosses the whole road in well under a second";
     var G = $$(fx, ".stage > svg").map(function (svg) {
       var vb = svg.viewBox.baseVal, r = vb.width > 1000 ? 8 : 4.2, o = { svg: svg, a: [], b: [], c: $$(svg, '[data-leg="c"]'), main: [], sc: [], prev: [-1, -1, -1] };
       for (var k = 0; k < 3; k++) {
@@ -526,7 +526,7 @@
     var D = [5500, 5500, 5500, 5500, 5500], T0 = [], TOT = 0, ph = -1;
     D.forEach(function (d) { T0.push(TOT); TOT += d; });
     var SHORT = ["Normal: the server serves every screen", "The link breaks: server unreachable", "The collector takes over the screens",
-      "Server out of reach? The plant keeps its screen.", "The link is back: the history catches up"];
+      "Server out of reach? The factory keeps its screen.", "The link is back: the history catches up"];
     var show = bar(fx, D.length, function (k) { t = T0[k] + 1; });
     if (reduce) t = T0[3] + 1500;
     var temp = 86.4, speed = 412, ang = 0, lvl = .58, tr = [], trT = 0;

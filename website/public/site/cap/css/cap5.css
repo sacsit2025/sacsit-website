@@ -164,3 +164,5 @@
 .fx.zk.paused .stage .f.on{animation-play-state:paused}
 @keyframes kbz{from{transform:scale(1)}to{transform:scale(1.8)}}
 .stage.camst.lt{background:linear-gradient(#e9eef3,#dfe6ed)}
+
+.wallhero>.wrap{width:100%}

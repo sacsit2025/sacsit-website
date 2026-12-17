@@ -1,10 +1,10 @@
 {
  "page": "04-ems",
- "title": "Execution Manufacturing System",
+ "title": "Manufacturing Execution System",
  "nav": "ems",
  "promise": "The line runs its own orders.",
  "hero": {
-  "kicker": "Capability 02 · Execution Manufacturing System",
+  "kicker": "Capability 02 · Manufacturing Execution System",
   "h1": "The line runs its own orders.",
   "dek": "The execution system on the SCADA's own database: the plant model, the signed recipe, the calendar, the batches and the record — one database for the whole plant.",
   "plate": "knowledge/assets/plates/SI-01.jpg"
@@ -16,7 +16,7 @@
    "title": "Everything it does, before any page explains any part of it:",
    "screen": {
     "asset": "knowledge/assets/screens/home/EMS-plan-month-day-panel.png",
-    "chrome": "EMS · the plan · one month, one day opened",
+    "chrome": "MES · the plan · one month, one day opened",
     "caption": "The plan · a month of orders on one line, one day opened: two orders, two batches, the real windows against the planned ones"
    },
    "items": [
@@ -72,7 +72,7 @@
     [
      "The plant written down once, in the order the product travels",
      "Every machine takes a level and a stage, and the line reads its own shape back to you",
-     "the engineer's EMS · Plant"
+     "the engineer's MES · Plant"
     ],
     [
      "One vessel to decide how big a batch is",
@@ -87,27 +87,27 @@
     [
      "A catalogue the plan can do arithmetic with",
      "Materials carry what they are, what one of them is, what is on hand and the density that lets weight and volume cross",
-     "the engineer's EMS · Materials"
+     "the engineer's MES · Materials"
     ],
     [
      "What the line makes, and how it is packed",
      "A product carries its base unit, what one piece holds, and a ladder of package sizes, biggest first",
-     "the engineer's EMS · Products"
+     "the engineer's MES · Products"
     ],
     [
      "A formula the plant may not run until quality signs it",
      "Draft, in review, approved. A supervisor approves and signs; approving retires the one before it",
-     "the engineer's EMS · Recipes"
+     "the engineer's MES · Recipes"
     ],
     [
      "A second formula for the same product, running beside the first",
      "Give the recipe its own name and its own timeline. One line can hold several",
-     "EMS · Recipes"
+     "MES · Recipes"
     ],
     [
      "Next week on a calendar",
      "Pick a day, one recipe, one number, one start time. The order, every batch, its window and the line's own tags are minted in one press",
-     "the engineer's EMS · Plan"
+     "the engineer's MES · Plan"
     ],
     [
      "A wash, a changeover or a shutdown to be planned, not suffered",
@@ -127,7 +127,7 @@
     [
      "What is running now, what is next, and how far it has to go",
      "The board draws it: one card per job, its batches as chips, and the machine and number the next boundary is waiting on",
-     "the operator's EMS · Jobs"
+     "the operator's MES · Jobs"
     ],
     [
      "A batch that came out off plan to find you",
@@ -194,12 +194,12 @@
    "screens": [
     {
      "asset": "knowledge/assets/brochure/ems/shot-plant.png",
-     "chrome": "EMS · Beverage Line 7 · Plant",
+     "chrome": "MES · Beverage Line 7 · Plant",
      "caption": "the plant tree, and the facts that fall out of it: the vessel, the machine the good count comes off, the counters"
     },
     {
      "asset": "knowledge/assets/brochure/ems/shot-material.png",
-     "chrome": "EMS · Beverage Line 7 · the material card",
+     "chrome": "MES · Beverage Line 7 · the material card",
      "caption": "a material carries what it is, what one of it is, what is on hand against its minimum, and the density that lets weight and volume cross",
      "alt": "a material carries what it is, what one of it is, what is on hand against its minimum, and the density that lets weight and volume cross"
     }
@@ -267,12 +267,12 @@
    "screens": [
     {
      "asset": "knowledge/assets/brochure/ems/shot-recipe-approve.png",
-     "chrome": "EMS · Beverage Line 7 · Recipes",
+     "chrome": "MES · Beverage Line 7 · Recipes",
      "caption": "the quality door: draft, in review, approved, and the note kept with whichever was pressed"
     },
     {
      "asset": "knowledge/assets/brochure/ems/shot-recipe-sheet.png",
-     "chrome": "EMS · Beverage Line 7 · the recipe sheet",
+     "chrome": "MES · Beverage Line 7 · the recipe sheet",
      "caption": "the recipe sheet: what each machine takes in and what comes out, grouped the way the product travels, and how big one batch is",
      "alt": "the recipe sheet: what each machine takes in and what comes out, grouped the way the product travels, and how big one batch is"
     }
@@ -305,7 +305,7 @@
    "title": "Nobody presses start.",
    "screen": {
     "asset": "knowledge/assets/brochure/ems/shot-plan.png",
-    "chrome": "EMS · Beverage Line 7 · Plan",
+    "chrome": "MES · Beverage Line 7 · Plan",
     "caption": "orders on the calendar: each batch with its own expected window, laid one after another"
    },
    "items": [
@@ -404,7 +404,7 @@
    "title": "Batches overlap, because lines do.",
    "screen": {
     "asset": "knowledge/assets/brochure/ems/shot-batches-live.png",
-    "chrome": "EMS · Beverage Line 7 · Jobs",
+    "chrome": "MES · Beverage Line 7 · Jobs",
     "caption": "two batches running at once on one line: one draining at the packer, the next charging at the vessel"
    },
    "items": [
@@ -520,12 +520,12 @@
    "screens": [
     {
      "asset": "knowledge/assets/brochure/ems/shot-record.png",
-     "chrome": "EMS · Beverage Line 7 · the record",
+     "chrome": "MES · Beverage Line 7 · the record",
      "caption": "the record: every line says how it is known, and the balance that tells you when a meter is lying"
     },
     {
      "asset": "knowledge/assets/brochure/ems/shot-record-qc.png",
-     "chrome": "EMS · Beverage Line 7 · the two signatures",
+     "chrome": "MES · Beverage Line 7 · the two signatures",
      "caption": "the two signatures that close a batch: the verdict a supervisor signs, and the count quality signs against the machine's own",
      "alt": "the two signatures that close a batch: the verdict a supervisor signs, and the count quality signs against the machine's own"
     }
@@ -593,12 +593,12 @@
    "screens": [
     {
      "asset": "knowledge/assets/brochure/ems/shot-jobs-board.png",
-     "chrome": "EMS · Beverage Line 7 · Jobs",
+     "chrome": "MES · Beverage Line 7 · Jobs",
      "caption": "the running job with the machine and the number the next boundary is waiting on"
     },
     {
      "asset": "knowledge/assets/brochure/ems/shot-quality-door.png",
-     "chrome": "EMS · Beverage Line 7 · the Quality door",
+     "chrome": "MES · Beverage Line 7 · the Quality door",
      "caption": "the Quality door: everything still unsigned, signed from the same screen while the line runs",
      "alt": "the Quality door: everything still unsigned, signed from the same screen while the line runs"
     }
@@ -740,7 +740,7 @@
    "screens": [
     {
      "asset": "knowledge/assets/brochure/ems/shot-batches-live.png",
-     "chrome": "EMS · Beverage Line 7 · two batches at once",
+     "chrome": "MES · Beverage Line 7 · two batches at once",
      "caption": "two batches running at once on one line: one draining at the packer, the next charging at the vessel"
     },
     {
@@ -748,7 +748,7 @@
       "knowledge/assets/brochure/ems/shot-record.png",
       "knowledge/assets/brochure/ems/shot-record-qc.png"
      ],
-     "chrome": "EMS · Beverage Line 7 · the record and its two signatures",
+     "chrome": "MES · Beverage Line 7 · the record and its two signatures",
      "caption": "every line says how it is known, the balance that tells you when a meter is lying — and the two signatures that close a batch"
     }
    ],

@@ -42,10 +42,10 @@ export const DOCUMENTS: readonly SiteDocument[] = [
   },
   {
     id: "ems",
-    title: "EMS · Execution Manufacturing System",
+    title: "MES · Manufacturing Execution System",
     file: "SOP-EMS-Module-EN.pdf",
     pages: "pdf · 16 pages",
-    cover: ["EMS", "MODULE"],
+    cover: ["MES", "MODULE"],
   },
   {
     id: "eps",

@@ -46,6 +46,9 @@ const config: NextConfig = {
       { source: "/partners/ai-startups", destination: "/", permanent: true },
       { source: "/partners/system-integrators", destination: "/for/system-integrators", permanent: true },
       { source: "/partners/machine-builders", destination: "/for/machine-builders", permanent: true },
+      // 17 Dec 2026: the module is called MES (Manufacturing Execution System); its old address, in every language
+      { source: "/ems", destination: "/mes", permanent: true },
+      { source: "/:lang(fr|de|es)/ems", destination: "/:lang/mes", permanent: true },
       { source: "/en", destination: "/", permanent: true },
       { source: "/en/:path*", destination: "/:path*", permanent: true },
     ];

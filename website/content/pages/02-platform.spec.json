@@ -14,7 +14,7 @@
    "type": "head",
    "id": "platform-born",
    "title": "One platform. Born integrated.",
-   "promise": "SCADA, Execution Manufacturing System, Equipment Performance System, maintenance and Enterprise Reporting are not five products that talk to each other through connectors.",
+   "promise": "SCADA, Manufacturing Execution System, Equipment Performance System, maintenance and Enterprise Reporting are not five products that talk to each other through connectors.",
    "brief": "They were born on one database, in the same transaction, under the same rights: what the operator watches, what the line runs, what maintenance plans and what the auditor signs are the same rows — so they cannot disagree, and there is nothing to connect, because there is nothing to connect."
   },
   {
@@ -479,7 +479,7 @@
    "title": "Five capabilities. One platform.",
    "groups": [
     {
-     "label": "SCADA first — the plant's screens, alarms, trends and history — then the four business capabilities born on the same rows: Execution Manufacturing System, Equipment Performance System, maintenance and Enterprise Reporting.",
+     "label": "SCADA first — the plant's screens, alarms, trends and history — then the four business capabilities born on the same rows: Manufacturing Execution System, Equipment Performance System, maintenance and Enterprise Reporting.",
      "cards": [
       {
        "plate": "knowledge/assets/wb/WB-05.jpg",
@@ -489,7 +489,7 @@
       },
       {
        "plate": "knowledge/assets/wb/WB-06.jpg",
-       "title": "Execution Manufacturing System",
+       "title": "Manufacturing Execution System",
        "trigger": "The line runs its own orders.",
        "text": "Nobody presses start: the line begins and ends its own jobs from two signals, stamped with the plant's own clock."
       },

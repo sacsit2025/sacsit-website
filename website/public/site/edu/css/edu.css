@@ -71,3 +71,5 @@
 .eduend .acts{justify-content:center}
 
 @media (prefers-reduced-motion:reduce){.wallhero .photo,.wallhero .photo img,.wallhero .over,.wallhero .over2,.fx-class *,.fan .pg{transition:none!important}}
+
+.wallhero>.wrap{width:100%}

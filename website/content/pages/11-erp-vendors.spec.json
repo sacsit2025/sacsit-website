@@ -48,7 +48,7 @@
    "title": "What comes back.",
    "cols": [
     [
-     "<b>Orders and batches</b> — EMS orders and batches, with made and used per batch.",
+     "<b>Orders and batches</b> — MES orders and batches, with made and used per batch.",
      "<b>The parts-store ledger</b> — what moved off the shelf, against which job.",
      "<b>Work orders</b> — with labour and parts priced."
     ],

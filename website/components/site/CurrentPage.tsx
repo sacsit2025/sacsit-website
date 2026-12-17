@@ -10,7 +10,7 @@ import { usePathname } from "next/navigation";
  * trigger on any capability page, the Partners trigger on any partner page - and the phone sheet's row label
  * with it. The underline is CSS (interaction.css).
  */
-const CAPABILITIES = ["/scada", "/ems", "/eps", "/maintenance", "/reporting"];
+const CAPABILITIES = ["/scada", "/mes", "/eps", "/maintenance", "/reporting"];
 
 export default function CurrentPage() {
   const pathname = usePathname();

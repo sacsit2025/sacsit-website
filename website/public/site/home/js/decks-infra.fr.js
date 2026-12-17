@@ -7,7 +7,7 @@
   var NS = 'http://www.w3.org/2000/svg';
   var LOOP = 16, S2 = 4, S3 = 8, S4 = 11.5, FAIL = 12.2, TAKE = 13.2;
   var CY = '#46c3ee', AM = '#ee9f46', RED = '#ff6b6b', GR = '#6ee7a8', SKY = '#bee6f5';
-  var MODS = [['SCADA', CY], ['EMS', AM], ['CMMS', GR], ['Reports', '#a78bfa'], ['Quality', '#f472b6'], ['Designer', SKY]];
+  var MODS = [['SCADA', CY], ['MES', AM], ['CMMS', GR], ['Reports', '#a78bfa'], ['Quality', '#f472b6'], ['Designer', SKY]];
   var LOCKS = ['Des droits sur chaque ligne', 'Ses propres secrets', 'Mises à jour signées', 'Accès d\'administration fermés'];
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 

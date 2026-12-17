@@ -24,7 +24,7 @@
     video.setAttribute('preload', 'auto');
     video.setAttribute('poster', POSTER);
     video.muted = true;
-    video.setAttribute('aria-label', 'SOP AI transforme l\'image d\'un ancien écran SCADA en page SOP vivante, de la première étape à la page en direct');
+    video.setAttribute('aria-label', 'SOP AI transforme l\'image d\'un ancien écran SCADA en écran SOP vivant, de la première étape à la dernière');
     var b = document.createElement('source'); b.src = MP4; b.type = 'video/mp4';
     video.appendChild(b);
     video.addEventListener('timeupdate', function () {

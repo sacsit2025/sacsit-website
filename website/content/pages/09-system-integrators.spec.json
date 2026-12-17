@@ -199,13 +199,13 @@
    "id": "partners-si-modules",
    "n": "05",
    "of": "11",
-   "title": "EMS, CMMS and EPS, with the SCADA",
+   "title": "MES, CMMS and EPS, with the SCADA",
    "plate": "knowledge/assets/wb/WB-06.jpg",
    "alt": "the end of a packaging line, cases on the rollers, a tablet with the day's schedule"
   },
   {
    "type": "prose",
-   "title": "The complete EMS and CMMS, integrated with the SCADA.",
+   "title": "The complete MES and CMMS, integrated with the SCADA.",
    "cols": [
     [
      "In the class, the execution system, the maintenance system and the report server are separate products with their own databases and licences, joined by an integration project. Here they are the same rows. That is the whole difference, and it is the one your client can price."
@@ -216,7 +216,7 @@
    "type": "prose",
    "cols": [
     [
-     "<b>EMS · execution</b> — plant model, materials and stock, products, recipes behind a quality door, orders on a calendar. Jobs the line starts and ends itself; batches that overlap like lines do; a batch record where every number says who measured it.",
+     "<b>MES · execution</b> — plant model, materials and stock, products, recipes behind a quality door, orders on a calendar. Jobs the line starts and ends itself; batches that overlap like lines do; a batch record where every number says who measured it.",
      "<b>CMMS · no data entry</b> — the machine's type plants parts, plans, checklists and failure words. Meters folded from the run record; the fault turned into a job in one tap; the technician on a phone; a parts ledger; a signed close that seals the record.",
      "<b>EPS · performance</b> — the run signal and the counters fold once, on the server. The operator is asked once, at the restart, in two taps. Losses priced in time, units and money; two honest OEEs; the page printed as paper in one press."
     ],
@@ -294,7 +294,7 @@
    "title": "Read your client list by trigger.",
    "cols": [
     [
-     "Situations 1 and 2 open with the SCADA and close with EMS and CMMS. Situations 3, 4 and 5 are one plant seen from production, maintenance and quality. Situation 9 is the door to machine builders. Mark each client on your list with the situations they are in today; most are in three or four."
+     "Situations 1 and 2 open with the SCADA and close with MES and CMMS. Situations 3, 4 and 5 are one plant seen from production, maintenance and quality. Situation 9 is the door to machine builders. Mark each client on your list with the situations they are in today; most are in three or four."
     ]
    ]
   },
@@ -304,7 +304,7 @@
    "chips": [
     "SCADA",
     "REPORTS",
-    "EMS",
+    "MES",
     "EPS",
     "CMMS"
    ],
@@ -318,19 +318,19 @@
     [
      "A plant with a SCADA, no execution system and no maintenance system",
      "\"We see the line. We know nothing about last night's production, or when that pump was serviced.\"",
-     "The complete EMS and CMMS on the existing PLCs; the SCADA replaced or kept beside; the record on top.",
+     "The complete MES and CMMS on the existing PLCs; the SCADA replaced or kept beside; the record on top.",
      "The whole plant on one database with no integration project."
     ],
     [
      "An end-of-life SCADA, the renewal on the table",
      "\"The incumbent's renewal invoice, an unsupported Windows, a discontinued version.\"",
-     "Migration line by line, PLCs kept; EMS and CMMS as the reason to switch rather than renew.",
-     "The record, EMS and CMMS arrive with the migration, not as three more products."
+     "Migration line by line, PLCs kept; MES and CMMS as the reason to switch rather than renew.",
+     "The record, MES and CMMS arrive with the migration, not as three more products."
     ],
     [
      "Production on paper and spreadsheets",
      "\"A customer complaint, a lost batch, an audit, a new quality manager.\"",
-     "EMS: recipes through a quality door, orders on a calendar, jobs the line runs itself, the batch record.",
+     "MES: recipes through a quality door, orders on a calendar, jobs the line runs itself, the batch record.",
      "A switch on the line, not a batch server; the plan is written to the line's own tags."
     ],
     [
@@ -366,7 +366,7 @@
     [
      "A new line or machine being commissioned",
      "\"An OEM delivers a line; the plant wants it on its own system from day one.\"",
-     "The line's HMI imported as one file, the machine builder's maintenance package, EMS and EPS switched on at start-up.",
+     "The line's HMI imported as one file, the machine builder's maintenance package, MES and EPS switched on at start-up.",
      "Build once, travel anywhere; the type library carries the builder's knowledge."
     ],
     [
@@ -449,7 +449,7 @@
      "the pair install, the drills, the runbook"
     ]
    ],
-   "note": "One platform, one licence per line you deploy: perpetual, per deployed line, on your own hardware or on the cloud backbone; the business capabilities — Execution Manufacturing System, Equipment Performance System, maintenance — per line, per year, support and updates inside. The engineering, the commissioning and the support at the plant are entirely yours."
+   "note": "One platform, one licence per line you deploy: perpetual, per deployed line, on your own hardware or on the cloud backbone; the business capabilities — Manufacturing Execution System, Equipment Performance System, maintenance — per line, per year, support and updates inside. The engineering, the commissioning and the support at the plant are entirely yours."
   },
   {
    "type": "chooser",
@@ -468,7 +468,7 @@
     ],
     [
      "Annual",
-     "EMS, EPS and CMMS every year the client keeps them, support and updates inside. The recurring line.",
+     "MES, EPS and CMMS every year the client keeps them, support and updates inside. The recurring line.",
      "`per line · per year · support and updates inside`"
     ],
     [
@@ -496,7 +496,7 @@
     "PAGE DESIGNER MANUAL",
     "CONFIGURATION MANUAL",
     "REPORTS MANUAL",
-    "EMS MANUAL",
+    "MES MANUAL",
     "EPS MANUAL",
     "CMMS MANUAL",
     "A FLIGHT-TEST DOCUMENT PER MODULE",

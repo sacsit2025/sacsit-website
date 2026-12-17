@@ -480,7 +480,7 @@
     },
     {
      "asset": "knowledge/assets/brochure/ems/shot-record-qc.png",
-     "chrome": "EMS · Beverage Line 7 · the two signatures",
+     "chrome": "MES · Beverage Line 7 · the two signatures",
      "caption": "where the verdict is signed: the batch record's two signatures, and the count quality signs against the machine's own",
      "alt": "where the verdict is signed: the batch record's two signatures, and the count quality signs against the machine's own"
     }

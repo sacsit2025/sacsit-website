@@ -42,7 +42,7 @@
 
   <!-- ============ top right · the execution system ============ -->
   <rect x="1280" y="122" width="260" height="94" rx="6" fill="#46C3EE"/>
-  <text class="chip" x="1410" y="177" text-anchor="middle">EMS</text>
+  <text class="chip" x="1410" y="177" text-anchor="middle">MES</text>
   <line class="gives" x1="1004" y1="152" x2="1266" y2="152" marker-end="url(#cmHeadR)"/>
   <line class="takes" x1="1266" y1="190" x2="1004" y2="190" marker-end="url(#cmHeadR)"/>
   <text class="cap" x="1135" y="141" text-anchor="middle">the window on the plan</text>
