@@ -18,8 +18,8 @@ const I18N_MAP: Record<string, string> = existsSync(I18N_MAP_FILE) ? JSON.parse(
 const config: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
-  // this repo lives inside the SOP cockpit today and detaches later: trace from HERE, never from a
-  // parent folder's lock file (Next warns about C:/Apps/sop/package-lock.json otherwise).
+  
+  
   outputFileTracingRoot: import.meta.dirname,
   // the 404 route reads its page from public/ at run time: make sure the file travels with the function
   outputFileTracingIncludes: {
@@ -37,23 +37,33 @@ const config: NextConfig = {
   },
   // The old pages' addresses (10 Dec 2026): Platform, Why SOP and the partner pages left the site; the two partner
   // pages that have a "Who it's for" page go there, the rest to Home. /en was the default locale's prefix.
+  
   async redirects() {
     return [
-      { source: "/platform", destination: "/", permanent: true },
-      { source: "/why-sop", destination: "/", permanent: true },
-      { source: "/partners", destination: "/", permanent: true },
-      { source: "/partners/erp-vendors", destination: "/", permanent: true },
-      { source: "/partners/ai-startups", destination: "/", permanent: true },
+      { source: "/build", destination: "/build-with-you", permanent: true },
+      { source: "/for/data-center", destination: "/for/data-centres", permanent: true },
+      { source: "/crew", destination: "/build-with-you", permanent: true },
+      { source: "/eps", destination: "/mes", permanent: true },
+      { source: "/ai", destination: "/platform", permanent: true },
+      { source: "/scada-mes", destination: "/platform", permanent: true },
+      { source: "/capabilities", destination: "/platform", permanent: true },
+      { source: "/ems", destination: "/mes", permanent: true },
+      { source: "/why-sop", destination: "/platform", permanent: true },
+      { source: "/partners", destination: "/for", permanent: true },
       { source: "/partners/system-integrators", destination: "/for/system-integrators", permanent: true },
       { source: "/partners/machine-builders", destination: "/for/machine-builders", permanent: true },
-      // 17 Dec 2026: the module is called MES (Manufacturing Execution System); its old address, in every language
-      { source: "/ems", destination: "/mes", permanent: true },
-      { source: "/:lang(fr|de|es)/ems", destination: "/:lang/mes", permanent: true },
-      // 18 Dec 2026: the landing page /scada-mes exists in English and French only; German and Spanish addresses go to the English page
-      { source: "/:lang(de|es)/scada-mes", destination: "/scada-mes", permanent: true },
+      { source: "/partners/erp-vendors", destination: "/", permanent: true },
+      { source: "/partners/ai-startups", destination: "/", permanent: true },
+      { source: "/for/data-centers", destination: "/for/data-centres", permanent: true },
+      { source: "/factory-owners", destination: "/for/plant-managers", permanent: true },
+      { source: "/more-projects", destination: "/for/system-integrators", permanent: true },
+      { source: "/remote-operations", destination: "/for/remote-sites", permanent: true },
+      { source: "/for/small-factories", destination: "/for/factories", permanent: true },
+      { source: "/existing-bms", destination: "/for/buildings", permanent: true },
+      { source: "/energy-sites", destination: "/for/energy", permanent: true },
       { source: "/en", destination: "/", permanent: true },
       { source: "/en/:path*", destination: "/:path*", permanent: true },
-    ];
+    ].flatMap((r) => /^\/en\b/.test(r.source) ? [r] : [r, { ...r, source: "/:lang(fr|de|es|it|ar)" + r.source, destination: r.destination === "/" ? "/:lang" : "/:lang" + r.destination }]);
   },
   // beforeFiles: checked before public/ and every route, so nothing else can answer these addresses first
   async rewrites() {
@@ -76,11 +86,11 @@ const config: NextConfig = {
       "img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://googleads.g.doubleclick.net https://*.g.doubleclick.net https://www.google.com https://*.google.com " + googleRegional,
       "font-src 'self'",
       "connect-src 'self' https://cloudflareinsights.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.google.com https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com https://*.doubleclick.net https://analytics.google.com " + googleRegional,
-      "frame-src https://challenges.cloudflare.com https://td.doubleclick.net https://www.googletagmanager.com",
+      "frame-src 'self' https://challenges.cloudflare.com https://td.doubleclick.net https://www.googletagmanager.com",
       "form-action 'self'",
       "base-uri 'self'",
       "object-src 'none'",
-      "frame-ancestors 'none'",
+      "frame-ancestors 'self'",
     ].join("; ");
     // The pages' own files keep their names from the mocks (no hash in them): a font never changes in place, so it
     // is cached for a year; css, js and pictures for a day (then served while refreshed for a week), so a fix
@@ -94,10 +104,14 @@ const config: NextConfig = {
           { key: "Content-Security-Policy", value: csp },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           { key: "X-Content-Type-Options", value: "nosniff" },
-          { key: "X-Frame-Options", value: "DENY" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
           { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains" },
           { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
         ],
+      },
+      {
+        source: "/night/:kind(i|f)/:file*",
+        headers: [{ key: "Cache-Control", value: year }],
       },
       {
         source: "/fonts/:path*",

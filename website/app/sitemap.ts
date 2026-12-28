@@ -6,7 +6,7 @@ import SEO from "@/_newsite/seo.json";
 const base = () => (process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.sacsit.com").replace(/\/$/, "");
 const pages = SEO.pages as Record<string, { noindex?: boolean }>;
 const i18n = SITE_MAP_I18N as Record<string, string>;
-const LANGS = ["fr", "ar", "de", "es"];
+const LANGS = ["fr", "de", "es", "it", "ar"];
 const inLang = (lang: string, path: string) => "/" + lang + (path === "/" ? "" : path);
 
 /** The site's addresses, from the one list next.config's rewrites read (_newsite/site-map.json) and the translated ones

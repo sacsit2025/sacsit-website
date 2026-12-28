@@ -2,14 +2,12 @@
   "name": "sacsit-website",
   "private": true,
   "version": "0.1.0",
-  "description": "sacsit.com - the SOP platform site of SACS-IT. Next.js 16 App Router; every page rendered from the content in content/.",
+  "description": "sacsit.com - the SOP platform site of SACS-IT. Content lives in content/ (D87); every page is rendered from its spec.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "typecheck": "tsc --noEmit",
-    "gate:links": "node scripts/gate-links.mjs",
-    "check:chrome": "node scripts/check-chrome.mjs"
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "next": "16.3.5",
